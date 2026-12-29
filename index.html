@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Eveline Schüpbach – Freelance IT-Consulting, Business Analysis, Requirements Engineering, Application Management sowie KI und digitale Innovation.">
+<meta name="theme-color" content="#FAFAF7">
+<title>Eveline Schüpbach – IT-Consulting & KI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --ivory:#FAFAF7;
+  --stone:#F0EFE9;
+  --ink:#1A1A18;
+  --muted:#6B6B62;
+  --accent:#1D6F5B;
+  --accent-light:#E1F5EE;
+  --accent-mid:#0F6E56;
+  --border:#E2E0D8;
+}
+body{font-family:'DM Sans',sans-serif;background:var(--ivory);color:var(--ink);font-size:16px;line-height:1.6}
+a{color:inherit;text-decoration:none}
+nav{display:flex;align-items:center;justify-content:space-between;padding:1.25rem 3rem;border-bottom:1px solid var(--border);background:var(--ivory);position:sticky;top:0;z-index:100}
+.logo{font-family:'DM Serif Display',serif;font-size:1.5rem;letter-spacing:-0.02em;color:var(--ink)}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:2rem;align-items:center}
+.nav-links a{font-size:0.9rem;color:var(--muted);font-weight:400;transition:color 0.2s}
+.nav-links a:hover{color:var(--ink)}
+.nav-cta{background:var(--accent);color:#fff !important;padding:0.5rem 1.25rem;border-radius:6px;font-size:0.875rem;font-weight:500;transition:background 0.2s !important}
+.nav-cta:hover{background:var(--accent-mid) !important;color:#fff !important}
+.hero{padding:6rem 3rem 5rem;max-width:860px;margin:0 auto;text-align:center}
+.hero-tag{display:inline-block;background:var(--accent-light);color:var(--accent-mid);font-size:0.8rem;font-weight:500;padding:0.35rem 0.9rem;border-radius:20px;margin-bottom:1.75rem;letter-spacing:0.03em}
+h1{font-family:'DM Serif Display',serif;font-size:3.5rem;line-height:1.15;letter-spacing:-0.03em;margin-bottom:1.5rem;color:var(--ink);font-weight:400}
+h1 em{color:var(--accent);font-style:normal}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:590px;margin:0 auto 2.5rem;font-weight:300;line-height:1.7}
+.hero-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn-primary{display:inline-block;background:var(--accent);color:#fff;padding:0.85rem 2rem;border-radius:8px;font-size:0.95rem;font-weight:500;border:none;cursor:pointer;transition:background 0.2s}
+.btn-primary:hover{background:var(--accent-mid)}
+.btn-secondary{display:inline-block;background:transparent;color:var(--ink);padding:0.85rem 2rem;border-radius:8px;font-size:0.95rem;font-weight:400;border:1px solid var(--border);cursor:pointer;transition:border-color 0.2s}
+.btn-secondary:hover{border-color:#aaa}
+.stats-bar{background:var(--stone);padding:2rem 3rem;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.stats-inner{max-width:1100px;margin:0 auto;display:flex;gap:3rem;justify-content:center;flex-wrap:wrap}
+.stat{text-align:center}
+.stat-num{font-family:'DM Serif Display',serif;font-size:2rem;color:var(--accent)}
+.stat-label{font-size:0.8rem;color:var(--muted)}
+.section{padding:5rem 3rem;max-width:1100px;margin:0 auto}
+.section-label{font-size:0.8rem;font-weight:500;letter-spacing:0.08em;color:var(--accent);text-transform:uppercase;margin-bottom:0.75rem}
+h2{font-family:'DM Serif Display',serif;font-size:2.25rem;letter-spacing:-0.02em;line-height:1.2;margin-bottom:1rem;font-weight:400}
+.section-sub{color:var(--muted);max-width:570px;font-size:1rem;font-weight:300;line-height:1.7;margin-bottom:3rem}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem}
+.service-card{background:#fff;border:1px solid var(--border);border-radius:12px;padding:2rem;transition:border-color 0.2s}
+.service-card:hover{border-color:var(--accent)}
+.service-icon{width:44px;height:44px;background:var(--accent-light);border-radius:10px;display:flex;align-items:center;justify-content:center;margin-bottom:1.25rem;font-size:1.25rem;color:var(--accent)}
+.service-card h3{font-size:1.05rem;font-weight:500;margin-bottom:0.5rem;letter-spacing:-0.01em}
+.service-card p{font-size:0.9rem;color:var(--muted);line-height:1.6;font-weight:300}
+.service-card.featured{border-color:var(--accent);background:linear-gradient(135deg,var(--accent-light) 0%,#fff 60%);position:relative;overflow:hidden}
+.service-card.featured::before{content:'KI & Innovation';position:absolute;top:1rem;right:1rem;background:var(--accent);color:#fff;font-size:0.7rem;font-weight:500;padding:0.2rem 0.6rem;border-radius:20px;letter-spacing:0.04em}
+.service-card.featured .service-icon{background:var(--accent);color:#fff;font-size:1.3rem}
+.service-card .data-pillars{margin-top:1rem;display:flex;flex-wrap:wrap;gap:0.4rem}
+.service-card .data-pillars span{font-size:0.75rem;color:var(--accent-mid);background:var(--accent-light);border:1px solid rgba(29,111,91,0.25);padding:0.2rem 0.6rem;border-radius:20px;font-weight:500}
+.how-strip{background:var(--stone);padding:5rem 3rem;border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.how-inner{max-width:1100px;margin:0 auto}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2rem;margin-top:3rem}
+.step{text-align:center;padding:1.5rem 1rem}
+.step-num{font-family:'DM Serif Display',serif;font-size:2.5rem;color:var(--accent-light);line-height:1;margin-bottom:0.75rem;-webkit-text-stroke:1.5px var(--accent)}
+.step h3{font-size:0.95rem;font-weight:500;margin-bottom:0.4rem}
+.step p{font-size:0.85rem;color:var(--muted);font-weight:300;line-height:1.6}
+.demo-card{background:#fff;border:1px solid var(--border);border-radius:16px;padding:2rem;margin-bottom:1.25rem}
+.demo-meta{font-size:0.85rem;color:var(--muted);margin-bottom:0.25rem}
+.demo-title{font-weight:500;font-size:1.05rem}
+.demo-text{font-size:.9rem;color:var(--muted);font-weight:300;margin-top:.5rem}
+.promise-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem;margin-top:2rem}
+.promise-item{padding:1.5rem;background:var(--stone);border-radius:10px}
+.promise-check{color:var(--accent);font-size:1.1rem;margin-bottom:0.5rem}
+.promise-item h4{font-size:0.95rem;font-weight:500;margin-bottom:0.25rem}
+.promise-item p{font-size:0.85rem;color:var(--muted);font-weight:300}
+.profile-section{display:grid;grid-template-columns:1fr 1.3fr;gap:3rem;align-items:start}
+.profile-statement{font-family:'DM Serif Display',serif;font-size:1.8rem;line-height:1.3}
+.profile-copy p{font-size:.95rem;color:var(--muted);font-weight:300;line-height:1.75;margin-bottom:1rem}
+.cta-band{background:var(--ink);color:#fff;padding:5rem 3rem;text-align:center}
+.cta-band h2{color:#fff;font-family:'DM Serif Display',serif;font-size:2.5rem;margin-bottom:1rem}
+.cta-band p{color:rgba(255,255,255,0.6);max-width:500px;margin:0 auto 2rem;font-weight:300}
+.cta-contact{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:1.5rem;justify-content:center}
+.cta-contact a,.cta-contact span{color:rgba(255,255,255,0.75);font-size:0.9rem;font-weight:300}
+.btn-light{display:inline-block;background:#fff;color:var(--ink);padding:0.9rem 2.25rem;border-radius:8px;font-size:0.95rem;font-weight:500;border:none;cursor:pointer}
+footer{background:var(--ivory);border-top:1px solid var(--border);padding:2rem 3rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.footer-logo{font-family:'DM Serif Display',serif;font-size:1.1rem}
+.footer-logo span{color:var(--accent)}
+footer p{font-size:0.8rem;color:var(--muted)}
+.footer-contact{display:flex;flex-wrap:wrap;gap:1.25rem;font-size:0.8rem;color:var(--muted)}
+.footer-contact a{color:var(--muted)}
+@media(max-width:700px){
+ nav{padding:1rem 1.25rem}.nav-links{gap:.8rem}.nav-links a:not(.nav-cta){display:none}
+ .hero{padding:4.5rem 1.25rem 3.8rem}.hero h1{font-size:2.55rem}.hero p{font-size:1.03rem}
+ .stats-bar{padding:1.5rem 1rem}.stats-inner{gap:1.3rem}
+ .section{padding:3.8rem 1.25rem}.how-strip{padding:3.8rem 1.25rem}
+ .cta-band{padding:4rem 1.25rem}.cta-band h2{font-size:2rem}
+ .profile-section{grid-template-columns:1fr;gap:1.5rem}
+ footer{padding:1.5rem 1.25rem}
+}
+</style>
+</head>
+<body>
+<nav>
+  <div class="logo">Eveline <span>Schüpbach</span></div>
+  <div class="nav-links">
+    <a href="#leistungen">Leistungen</a>
+    <a href="#projekte">Projekte</a>
+    <a href="#profil">Über mich</a>
+    <a href="#kontakt" class="nav-cta">Kontakt</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-tag">✦ IT-Consulting & KI für Unternehmen</div>
+  <h1>Business verstehen. <em>Lösungen gestalten.</em><br>Mit Erfahrung und KI.</h1>
+  <p>Ich verbinde Fachbereich, IT und neue Technologien. Ich unterstütze Unternehmen dabei, Anforderungen zu klären, Prozesse zu verbessern und digitale Lösungen pragmatisch umzusetzen.</p>
+  <div class="hero-actions">
+    <a class="btn-primary" href="https://www.linkedin.com/in/evelineschuepbach/" target="_blank" rel="noopener">Kontakt aufnehmen</a>
+    <a class="btn-secondary" href="#projekte">Projekte ansehen →</a>
+  </div>
+</div>
+
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat"><div class="stat-num">20+ Jahre</div><div class="stat-label">Berufs- und IT-Erfahrung</div></div>
+    <div class="stat"><div class="stat-num">CH & UK</div><div class="stat-label">Internationale Erfahrung</div></div>
+    <div class="stat"><div class="stat-num">Fachlich + IT</div><div class="stat-label">Schnittstellenkompetenz</div></div>
+    <div class="stat"><div class="stat-num">Remote</div><div class="stat-label">Projektarbeit möglich</div></div>
+  </div>
+</div>
+
+<div class="section" id="leistungen">
+  <div class="section-label">Leistungen</div>
+  <h2>Wie ich Sie unterstützen kann</h2>
+  <p class="section-sub">Ob Business- und IT-Anforderungen, Applikationslandschaften oder neue KI-Möglichkeiten: Ich bringe Struktur in komplexe Fragestellungen und begleite die Umsetzung.</p>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">⌕</div>
+      <h3>Business Analysis</h3>
+      <p>Geschäftsprozesse verstehen, fachliche Fragestellungen analysieren und gemeinsam mit den Beteiligten passende Lösungen entwickeln.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">▤</div>
+      <h3>Requirements Engineering</h3>
+      <p>Bedürfnisse erheben, Anforderungen strukturieren und in nachvollziehbare Spezifikationen, User Stories und Lösungskonzepte übersetzen.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">◫</div>
+      <h3>Application Management</h3>
+      <p>Applikationsbetrieb und Weiterentwicklung koordinieren, Releases und Changes begleiten sowie Fachbereiche, IT und Dienstleister abstimmen.</p>
+    </div>
+    <div class="service-card featured">
+      <div class="service-icon">✳</div>
+      <h3>KI & digitale Innovation</h3>
+      <p>KI-Potenziale erkennen, Ideen praktisch erproben und digitale Prototypen entwickeln. Im Mittelpunkt steht der konkrete Nutzen im Arbeitsalltag.</p>
+      <div class="data-pillars">
+        <span>Generative KI</span><span>Chatbots</span><span>Automatisierung</span><span>Prototypen</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="how-strip">
+  <div class="how-inner" id="ablauf">
+    <div class="section-label">Zusammenarbeit</div>
+    <h2>Von der Fragestellung zur tragfähigen Lösung</h2>
+    <div class="steps">
+      <div class="step"><div class="step-num">01</div><h3>Verstehen</h3><p>Ziele, Ausgangslage und Bedürfnisse der Beteiligten klären.</p></div>
+      <div class="step"><div class="step-num">02</div><h3>Strukturieren</h3><p>Prozesse, Anforderungen und Handlungsoptionen greifbar machen.</p></div>
+      <div class="step"><div class="step-num">03</div><h3>Umsetzen</h3><p>Lösungen mit Fachbereich, IT und Partnern koordinieren.</p></div>
+      <div class="step"><div class="step-num">04</div><h3>Weiterentwickeln</h3><p>Ergebnisse überprüfen und Verbesserungen nachhaltig verankern.</p></div>
+    </div>
+  </div>
+</div>
+
+<div class="section" id="projekte">
+  <div class="section-label">Projekte & Einblicke</div>
+  <h2>Erfahrung aus der Praxis</h2>
+  <p class="section-sub">Ausgewählte berufliche Projekterfahrungen und eigene Vorhaben. Vertrauliche Informationen von Arbeitgebern und Kunden bleiben geschützt.</p>
+  <div class="demo-card">
+    <div class="demo-meta">Gesundheitswesen · Centris</div>
+    <div class="demo-title">Einführung SwissDRG</div>
+    <p class="demo-text">Stellvertretende Projektleitung bei der Einführung des Fallpauschalensystems im Schweizer Gesundheitsmarkt.</p>
+  </div>
+  <div class="demo-card">
+    <div class="demo-meta">Business Analysis · Centris</div>
+    <div class="demo-title">Rechnungsprüfung und Zusatzmodul</div>
+    <p class="demo-text">Projektleitung, Mitarbeit als Business Analystin sowie Aufbau und Leitung einer Erfahrungsaustauschgruppe.</p>
+  </div>
+  <div class="demo-card">
+    <div class="demo-meta">Application Management</div>
+    <div class="demo-title">Release-, Change- und Applikationsbetrieb</div>
+    <p class="demo-text">Koordination von Releases, Changes, Tests und Weiterentwicklung geschäftskritischer Anwendungen.</p>
+  </div>
+  <div class="demo-card">
+    <div class="demo-meta">Eigene KI-Initiative</div>
+    <div class="demo-title">SmartFlow</div>
+    <p class="demo-text">Konzeption und Entwicklung einer eigenen Initiative rund um KI-Anwendungen, Prozessberatung und digitale Lösungen.</p>
+  </div>
+  <div class="demo-card">
+    <div class="demo-meta">Eigener Prototyp · Healthcare</div>
+    <div class="demo-title">CareEntry</div>
+    <p class="demo-text">Konzept für vereinfachte digitale Eintrittsprozesse in Pflegeeinrichtungen mit strukturierten Daten und KI-Unterstützung.</p>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-label">Über mich</div>
+  <h2>Fachliches Verständnis. Technischer Blick. Praktische Umsetzung.</h2>
+  <div class="profile-section">
+    <div class="profile-statement">Ich bringe Fachbereich und IT zusammen – und behalte dabei immer den Geschäftsprozess im Blick.</div>
+    <div class="profile-copy">
+      <p>Ich bin Business Analystin, Requirements Engineer und Application Managerin mit langjähriger Erfahrung in komplexen Applikationslandschaften. Meine beruflichen Stationen umfassen das Gesundheits- und Versicherungswesen sowie Software- und IT-Dienstleistungen in der Schweiz und in Grossbritannien.</p>
+      <p>Ich kenne operative Anforderungen ebenso wie Projektarbeit, Tests, Releases und die kontinuierliche Weiterentwicklung von Anwendungen. Dabei bewege ich mich sicher zwischen Fachbereichen, technischen Ansprechpartnern und externen Dienstleistern.</p>
+      <p>Parallel beschäftige ich mich mit generativer KI, Automatisierung und der Entwicklung eigener digitaler Prototypen. Ich bin offen für Freelance-Mandate, projektbezogene Einsätze und ausgewählte Zusammenarbeiten.</p>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="section-label">Was Sie erwarten dürfen</div>
+  <h2>Zusammenarbeit auf Augenhöhe</h2>
+  <div class="promise-grid">
+    <div class="promise-item"><div class="promise-check">✓</div><h4>Verständliche Kommunikation</h4><p>Komplexe Themen klar erklären und gemeinsam tragfähige Entscheidungen treffen.</p></div>
+    <div class="promise-item"><div class="promise-check">✓</div><h4>Praxisorientierung</h4><p>Lösungen entwickeln, die zu Prozessen, Menschen und Rahmenbedingungen passen.</p></div>
+    <div class="promise-item"><div class="promise-check">✓</div><h4>Breiter Blick</h4><p>Fachliche, technische und organisatorische Aspekte zusammenführen.</p></div>
+    <div class="promise-item"><div class="promise-check">✓</div><h4>Flexibler Einsatz</h4><p>Freelance-Mandate und projektbezogene Unterstützung, vor Ort oder remote.</p></div>
+  </div>
+</div>
+
+<div class="cta-band" id="kontakt">
+  <h2>Sie suchen Unterstützung für Ihr Vorhaben?</h2>
+  <p>Ob Business Analysis, Requirements Engineering, Application Management oder KI: Ich freue mich darauf, mehr über Ihre Herausforderung zu erfahren.</p>
+  <a class="btn-light" href="https://www.linkedin.com/in/evelineschuepbach/" target="_blank" rel="noopener">Auf LinkedIn Kontakt aufnehmen →</a>
+  <div class="cta-contact"><a href="https://www.linkedin.com/in/evelineschuepbach/" target="_blank" rel="noopener">LinkedIn · Eveline Schüpbach</a><span>Schweiz · Remote möglich</span></div>
+</div>
+
+<footer>
+  <div class="footer-logo">Eveline <span>Schüpbach</span></div>
+  <div class="footer-contact"><a href="https://www.linkedin.com/in/evelineschuepbach/" target="_blank" rel="noopener">LinkedIn</a><span>IT-Consulting · KI & digitale Innovation</span></div>
+  <p>© 2026 Eveline Schüpbach</p>
+</footer>
+</body>
+</html>
